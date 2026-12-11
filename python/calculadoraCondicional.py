@@ -1,6 +1,10 @@
+
+
+
 a = input("INGRESE LA CONTRASEÑA: ")
 if (a == "PATOS"):
         print("CORRECTO")
+        
         
 elif (a == "PATO"):
        print("NOOOOOOOO,DENUEVO")
@@ -41,6 +45,7 @@ while True:
         num2 = input("Ingresa el segundo numero: ")
         num2 = int(num2)
         print("El resultado de la suma es:",num1+num2)
+        
 
     if opcion == "2":
         num1 = input("ingresa el primer numero: ")
